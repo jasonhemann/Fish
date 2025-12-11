@@ -45,7 +45,7 @@
   [server
    #; (server player#/c wait-for-sec port#)
    ;; returns the list of winners and cheaters/failures 
-   ;; runsning an manager on the players that connected on port# in time
+   ;; running a manager on the players that connected on port# in time
    ;; plus the house players (if any) 
    ;; wait-for-sec seconds or N >= player# as soon as that many signed up 
    (->i ([config (hash-carrier/c options)]) ([players any/c]) (r results/c))]))
